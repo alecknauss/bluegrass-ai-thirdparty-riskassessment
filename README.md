@@ -3,6 +3,7 @@ Project Overview
 Project: AI Third-Party Risk Assessment
 Organization: Bluegrass Health Technologies (fictional)
 Vendor: SummitAI Solutions (fictional)
+Frameworks: NIST AI Risk Management Framework
 
 Business scenario: BHT wants to deploy SummitAI's generative AI assistant to summarize internal policies, vendor contracts, and operational documents.
 
